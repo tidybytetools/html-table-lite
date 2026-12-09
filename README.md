@@ -10,14 +10,14 @@
 # html-table-lite
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/html-table-lite/blob/main/LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Tests](https://github.com/tidybytetools/html-table-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/html-table-lite/actions/workflows/tests.yml)
 
 Free tool that pulls the tables out of a web page or an HTML file and saves them as CSV or JSON. Merged cells (colspan and rowspan) are filled in for you.
 
 Need it at scale in the cloud? The pay-per-use [Extract HTML Tables to CSV & JSON](https://apify.com/tidybytetools/html-table-extractor?utm_source=github&utm_medium=readme&utm_campaign=html-table-lite) on Apify costs $0.0005 per data row saved, header rows and failed pages free. It runs many pages at once in the cloud, works from the Apify API and MCP, and saves every table to a dataset.
 
-Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.9 and newer, on Windows, Mac and Linux.
+Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.10 and newer, on Windows, Mac and Linux.
 
 Also searched as: ES: extraer tablas HTML a CSV / PT: extrair tabelas HTML / DE: HTML-Tabellen extrahieren / FR: extraire des tableaux HTML / JA: HTMLテーブル抽出
 
