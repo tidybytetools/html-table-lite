@@ -1,0 +1,9 @@
+# html-table-lite
+
+> Pull tables out of a web page or HTML file into CSV or JSON. Merged cells handled. No installs.
+
+- Install: pip install git+https://github.com/tidybytetools/html-table-lite
+- Command: html-table-lite --help
+- Exit codes: 0 ok, 1 some items failed, 2 bad input
+- Cloud version (pay per use): https://apify.com/tidybytetools/html-table-extractor
+- License: MIT
